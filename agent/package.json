@@ -14,7 +14,8 @@
     "lint": "biome check .",
     "format": "biome format --write .",
     "dev": "pnpm -r run build && tsx packages/agent-cli/src/index.ts",
-    "start": "node packages/agent-cli/dist/index.js"
+    "start": "node packages/agent-cli/dist/index.js",
+    "llm:smoke": "pnpm build && tsx scripts/llm-smoke.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",

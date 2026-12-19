@@ -1,0 +1,15 @@
+{
+  "defaultProvider": "deepseek",
+  "providers": {
+    "deepseek": {
+      "type": "openai-compatible",
+      "baseUrl": "https://api.deepseek.com",
+      "apiKey": "sk-REPLACE_WITH_YOUR_KEY",
+      "model": "deepseek-chat",
+      "temperature": 0.2,
+      "maxTokens": 2048,
+      "timeoutMs": 60000,
+      "headers": {}
+    }
+  }
+}

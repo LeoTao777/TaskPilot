@@ -8,7 +8,7 @@ export default defineConfig({
         new URL("./packages/agent-core/src/index.ts", import.meta.url),
       ),
       "@taskpilot/agent-shared": fileURLToPath(
-        new URL("./packages/agent-shared/src/index.ts", import.meta.url),
+        new URL("./packages/shared/src/index.ts", import.meta.url),
       ),
       "@taskpilot/agent-tools": fileURLToPath(
         new URL("./packages/agent-tools/src/index.ts", import.meta.url),

@@ -2,3 +2,7 @@ node_modules/
 packages/*/dist/
 coverage/
 *.tsbuildinfo
+
+# Local LLM config (may contain API keys)
+llm.local.json
+
