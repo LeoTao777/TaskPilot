@@ -35,7 +35,7 @@ TaskPilot/
 │   └── tests/
 ├── tests/                         .NET 测试项目
 ├── contracts/                     OpenAPI、JSON Schema、Agent 协议
-├── docs/                          架构、协议、数据库与 ADR
+├── docs/                          架构、协议、数据库、spec 与 ADR
 └── scripts/                       初始化、开发、构建脚本
 ```
 
@@ -97,13 +97,22 @@ pnpm --dir agent test
 - WPF 主窗口骨架与 Agent 面板占位
 - TypeScript Agent JSON-RPC 桥
 - `task.list` / `task.create` / `task.complete` / `task.delete` 工具
+- Agent 领域模型（会话/消息/动作）、仓储与进程启动管理器
 
 ## 后续阶段
 
 1. WPF 任务列表、详情、项目视图接入真实 API / 本地服务
-2. Agent 对话流、大模型 Provider 与会话持久化
+2. Agent 协议客户端、对话循环（大模型 Provider）与会话持久化
 3. 工作流定时任务
 4. 云效集成
 5. EF Core Migration 替换 `EnsureCreated`
 
-更多说明见 `docs/` 与 `contracts/`。
+## 文档索引
+
+- `docs/agent.md` — Agent 骨架与现有能力
+- `docs/agent-todo.md` — Agent 开发 TODO
+- `docs/agent-protocol.md` — Agent JSON-RPC 协议
+- `docs/spec/project-structure.md` — 项目分层与包分级依据
+- `docs/architecture.md` — 架构说明
+- `docs/database.md` — 数据库说明
+- `docs/decisions/` — 架构决策记录（ADR）

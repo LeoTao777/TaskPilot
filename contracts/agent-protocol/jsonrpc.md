@@ -25,6 +25,15 @@ node agent/packages/agent-cli/dist/index.js
 | `task.complete` | `{ "taskId": "uuid" }` | `TaskDto` |
 | `task.delete` | `{ "taskId": "uuid" }` | `{ "deleted": true }` |
 
+## Current limitations
+
+- Request/response only: no batch, no notifications (a request without `id` still gets a response).
+- No server-initiated push or streaming events.
+- No session context parameter yet (`ToolContext.sessionId` is reserved).
+- No cancel method; business errors are reported as `-32603`.
+
+Planned methods (`agent.chat`, `agent.cancel`) and the TODO plan are documented in `docs/agent-todo.md`.
+
 ## Error codes
 
 | Code | Meaning |

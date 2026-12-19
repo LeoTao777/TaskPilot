@@ -45,4 +45,7 @@ Domain         -> (no project references)
 - 任务服务、仓储和 Minimal API 已打通最小闭环。
 - WPF 主窗口包含任务区域与 Agent 对话区域占位视图。
 - TypeScript Agent 支持通过 stdio JSON-RPC 调用 `task.*` 工具。
-- 工作流、云效集成、Agent 对话记忆与大模型接入留待后续阶段。
+- C# 侧 Agent 领域模型、仓储、进程管理器已存在；协议客户端与 Agent 应用服务仅有接口/桩。
+- 工作流、云效集成、Agent 对话循环与大模型接入留待后续阶段。
+
+Agent 相关细节见 [`docs/agent.md`](agent.md)、[`docs/agent-todo.md`](agent-todo.md)、[`docs/agent-protocol.md`](agent-protocol.md)，项目分层依据见 [`docs/spec/project-structure.md`](spec/project-structure.md)。
