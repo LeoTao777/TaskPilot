@@ -1,0 +1,29 @@
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+.vs/
+
+# Local data
+*.db
+*.db-shm
+*.db-wal
+
+# Node / TypeScript
+node_modules/
+agent/**/dist/
+.pnpm-store/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

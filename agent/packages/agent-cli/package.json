@@ -1,0 +1,23 @@
+{
+  "name": "@taskpilot/agent-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "taskpilot-agent": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@taskpilot/agent-core": "workspace:*",
+    "@taskpilot/agent-shared": "workspace:*",
+    "@taskpilot/agent-tools": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}

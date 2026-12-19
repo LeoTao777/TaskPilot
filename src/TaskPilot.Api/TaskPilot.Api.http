@@ -1,0 +1,21 @@
+@TaskPilot_Api_HostAddress = http://localhost:5261
+
+GET {{TaskPilot_Api_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+GET {{TaskPilot_Api_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+POST {{TaskPilot_Api_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "整理 TaskPilot 需求",
+  "priority": "High"
+}
+
+###

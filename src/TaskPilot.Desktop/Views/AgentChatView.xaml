@@ -1,0 +1,63 @@
+<UserControl x:Class="TaskPilot.Desktop.Views.AgentChatView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{StaticResource CardBrush}">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="Agent 协作"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource TextPrimaryBrush}" />
+            <TextBlock Margin="0,4,0,0"
+                       FontSize="12"
+                       Foreground="{StaticResource TextMutedBrush}"
+                       Text="TypeScript Runtime / JSON-RPC" />
+        </StackPanel>
+
+        <Border Grid.Row="1"
+                Margin="0,16,0,12"
+                Padding="14"
+                Background="#F9FAFB"
+                BorderBrush="{StaticResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="8">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="Agent 对话面板"
+                           HorizontalAlignment="Center"
+                           FontSize="14"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource TextPrimaryBrush}" />
+                <TextBlock Margin="0,8,0,0"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           FontSize="12"
+                           Foreground="{StaticResource TextMutedBrush}"
+                           Text="后续接入 stdio JSON-RPC 与 task.* 工具调用。" />
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <TextBox Height="36"
+                     VerticalContentAlignment="Center"
+                     Padding="10,0"
+                     IsEnabled="False"
+                     Text="Agent 通道尚未连接" />
+            <Button Grid.Column="1"
+                    Margin="8,0,0,0"
+                    Padding="14,6"
+                    Content="发送"
+                    IsEnabled="False" />
+        </Grid>
+    </Grid>
+</UserControl>
